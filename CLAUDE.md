@@ -52,7 +52,9 @@ Birdwatching page served at `/observacao-de-aves/`.
 It is published but not linked from the main site or listed in `sitemap.xml` while the Ecolodge team reviews it.
 It is plain hand-written HTML (`index.html`) and CSS (`aves.css`) with no build step and no JS.
 It started as a Tailwind/Gemini draft from the Ecolodge team that was rewritten without Tailwind, so when the team sends a new version, port the content changes into this markup instead of dropping their file in.
-Bird photos in `images/aves/` come from Wikimedia Commons and are credited in the footer; keep the credits in sync when a photo changes.
+Bird photos in `observacao-de-aves/images/aves/` come from Wikimedia Commons or iNaturalist (CC-licensed only, never photos from news sites or other businesses), are self-hosted at most 720 px on the long side, and are credited in the footer; keep the credits in sync when a photo changes.
+Team drafts edited outside the repo may carry a `<base href>` pointing at the live site (which makes local tests load production files) and an inline `<style>` block: drop the former and move the latter into `aves.css`.
+The Margaretta's hermit card uses a Great-billed Hermit photo from Acre as a placeholder until the team sends a photo of the Bahia population.
 Species names follow the eBird pt-BR taxonomy, and each "Ver ficha no eBird" link uses the eBird species code for that scientific name.
 When it is approved, add `<li><a href="observacao-de-aves/">Observação de Aves</a></li>` to `#nav` in `index.html` (before "Reservas") and add the URL to `sitemap.xml`.
 With 7 items the nav wraps to two rows between 737px and about 860px, so in both `main.scss` and `main.css` also change the narrower `#nav > ul > li` rule to `font-size: 0.9em`, `margin-left`/`margin-right: 0.15em` and `padding-left`/`padding-right: 0.45em`, and add a narrow-only (841-960px) rule with `margin-left`/`margin-right: 0.35em` and `padding-left`/`padding-right: 0.6em` (only the horizontal sides: the template relies on the negative top margin).
