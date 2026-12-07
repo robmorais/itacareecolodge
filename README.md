@@ -2,6 +2,8 @@
 
 Site oficial da pousada: https://www.itacareecolodge.com.br
 
+Primeira vez? Comece por [PRIMEIROS-PASSOS.md](PRIMEIROS-PASSOS.md) para preparar o computador.
+
 ## Como funciona
 
 - É um site simples (HTML e CSS), sem banco de dados e sem programa para "compilar".
@@ -25,16 +27,18 @@ Site oficial da pousada: https://www.itacareecolodge.com.br
 
 ## Passo a passo de uma alteração
 
-1. Descreva a mudança para o assistente de IA (Claude ou Gemini) em português, do jeito que você explicaria para uma pessoa.
-2. Faça uma mudança por vez. Assim, se algo der errado, é fácil desfazer só ela.
-3. **Teste antes de publicar** (passo obrigatório, mesmo que a IA diga que está tudo certo):
+1. Peça à IA para atualizar o projeto (`git pull`), para começar da versão mais recente.
+2. Descreva a mudança para o assistente de IA (Claude ou Gemini) em português, do jeito que você explicaria para uma pessoa.
+3. Faça uma mudança por vez. Assim, se algo der errado, é fácil desfazer só ela.
+4. **Teste antes de publicar** (passo obrigatório, mesmo que a IA diga que está tudo certo):
    - Dê dois cliques no `index.html` da página que você mudou (o da pasta principal, de `parceiros/` ou de `observacao-de-aves/`) para abrir no navegador.
    - Confira a parte que mudou e passe os olhos pelo resto da página: nada pode ter saído do lugar.
    - Diminua a largura da janela até ficar estreita como um celular e confira de novo.
    - Clique nos botões e links que você mexeu.
-4. Só então peça à IA para fazer o commit e o push no `main`.
-5. **Confira o site no ar** 2 minutos depois, no computador e no seu celular: https://www.itacareecolodge.com.br (se não aparecer a mudança, atualize a página).
-6. Algo quebrou? Peça à IA: "desfaça meu último commit e publique de novo" (`git revert`). O site volta ao que era em 1 a 2 minutos.
+5. Só então peça à IA para fazer o commit e o push no `main`.
+6. **Confira o site no ar** 2 minutos depois, no computador e no seu celular: https://www.itacareecolodge.com.br (se não aparecer a mudança, atualize a página).
+7. Algo quebrou? Peça à IA: "desfaça meu último commit e publique de novo" (`git revert`).
+   O site volta ao que era em 1 a 2 minutos.
 
 Exemplo de pedido:
 

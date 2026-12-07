@@ -24,10 +24,12 @@ They are also repeated in `observacao-de-aves/index.html` and `parceiros/_src/bu
 
 ## Working with non-technical collaborators
 
-People on the marketing team edit this repo with an AI assistant and may not know git or HTML; `README.md` is the short guide written for them.
+People on the marketing team edit this repo with an AI assistant and may not know git or HTML; `README.md` is the short guide written for them and `PRIMEIROS-PASSOS.md` covers their one-time setup (git, GitHub CLI login, clone); they work from an AI CLI (Gemini CLI or Claude Code), so you run git for them.
 When helping them:
 - Talk in plain pt-BR and explain what changed in terms of what visitors will see, not code.
+- Before editing, run `git pull` so they start from the latest `origin/main`; if the working tree has changes you did not make, stop and ask before touching them.
 - They commit straight to `main`, which publishes within minutes, so never commit or push until they have tested the change and explicitly said to publish.
+- If `git push` fails for lack of credentials, ask them to run `gh auth login` themselves (it is interactive) instead of trying to configure authentication.
 - Keep each commit to one focused change, so a single `git revert` undoes it cleanly if something breaks.
 - If you can open a browser, serve the site locally and show screenshots at desktop and mobile widths, and check nothing else on the page shifted.
 - If you cannot, say so plainly and walk them through the manual test in `README.md` instead of claiming the change works.
